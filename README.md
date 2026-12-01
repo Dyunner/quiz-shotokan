@@ -36,4 +36,4 @@ Abra `quiz_shotokan.html` em um navegador. O projeto é autocontido e não preci
 4. Ao terminar, confira o resultado e a revisão das respostas incorretas.
 
 O menu **Perguntas** permite consultar o banco de perguntas e selecionar uma faixa para ver também as questões específicas.
->>>>>>> origin/master
+
