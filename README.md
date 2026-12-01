@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Quiz Shotokan Karate
 
 Quiz interativo para estudar conceitos, técnicas e kata do karatê Shotokan.
